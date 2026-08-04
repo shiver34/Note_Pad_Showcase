@@ -7,7 +7,13 @@
 ---
 
 ## 📱 Ekran Görüntüleri
-*(Buraya uygulamanın ana sayfasından, odak bahçesinden, sesli kayıt dalgalarından ve kilitli kasa ekranından 3-4 adet ekran görüntüsü sürükleyip bırakabilirsiniz.)*
+<img width="1280" height="2856" alt="Screenshot_1785836919" src="https://github.com/user-attachments/assets/e50fc966-9995-420d-9d97-bb5482c47f5f" />
+<img width="1280" height="2856" alt="Screenshot_1785836892" src="https://github.com/user-attachments/assets/45b52f28-be2f-48c7-8f63-4a6484f0ed31" />
+<img width="1280" height="2856" alt="Screenshot_1785836887" src="https://github.com/user-attachments/assets/1ea520e1-83fd-4508-922c-b0e6920b6a2a" />
+<img width="1280" height="2856" alt="Screenshot_1785836774" src="https://github.com/user-attachments/assets/761e21d4-694e-4b93-8e69-26accae55ed0" />
+<img width="1280" height="2856" alt="Screenshot_1785836884" src="https://github.com/user-attachments/assets/45930137-1f28-46d6-92e0-eb36b4b08642" />
+<img src="https://github.com/user-attachments/assets/9339916b-5827-470f-9b18-9afb44f18520" width="250"/>
+
 
 ---
 
