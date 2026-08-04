@@ -7,12 +7,12 @@
 ---
 
 ## 📱 Ekran Görüntüleri
-<img src="https://github.com/user-attachments/assets/e50fc966-9995-420d-9d97-bb5482c47f5f" width="250"/>
-<img src="https://github.com/user-attachments/assets/45b52f28-be2f-48c7-8f63-4a6484f0ed31" width="250"/>
-<img src="https://github.com/user-attachments/assets/1ea520e1-83fd-4508-922c-b0e6920b6a2a" width="250"/>
-<img src="https://github.com/user-attachments/assets/761e21d4-694e-4b93-8e69-26accae55ed0" width="250"/>
-<img src="https://github.com/user-attachments/assets/45930137-1f28-46d6-92e0-eb36b4b08642" width="250" />
-<img src="https://github.com/user-attachments/assets/9339916b-5827-470f-9b18-9afb44f18520" width="250"/>
+<img src="https://github.com/user-attachments/assets/e50fc966-9995-420d-9d97-bb5482c47f5f" width="200"/>
+<img src="https://github.com/user-attachments/assets/45b52f28-be2f-48c7-8f63-4a6484f0ed31" width="200"/>
+<img src="https://github.com/user-attachments/assets/1ea520e1-83fd-4508-922c-b0e6920b6a2a" width="200"/>
+<img src="https://github.com/user-attachments/assets/761e21d4-694e-4b93-8e69-26accae55ed0" width="200"/>
+<img src="https://github.com/user-attachments/assets/45930137-1f28-46d6-92e0-eb36b4b08642" width="200" />
+<img src="https://github.com/user-attachments/assets/9339916b-5827-470f-9b18-9afb44f18520" width="200"/>
 
 
 ---
